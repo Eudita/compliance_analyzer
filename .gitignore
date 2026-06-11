@@ -1,0 +1,5 @@
+.env
+chromadb/
+uploads/
+test.py
+requirements.txt
